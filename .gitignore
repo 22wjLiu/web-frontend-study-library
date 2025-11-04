@@ -1,0 +1,18 @@
+# Node.js dependencies
+/node_modules/
+
+# pnpm store
+/.pnpm/
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# Build outputs
+/dist/
+/build/
+
+# MacOS specific files
+.DS_Store
