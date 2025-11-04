@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>一个简单的前端学习库</title>
+    <base href="#" />
+    <!-- 全局设置 -->
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        color: #606266;
+      }
+
+      a {
+        text-decoration: none;
+      }
+
+      h3 {
+        color: black;
+      }
+
+      .mt-20 {
+        margin-top: 20px;
+      }
+
+      .ml-20 {
+        margin-left: 20px;
+      }
+
+      .mr-20 {
+        margin-right: 20px;
+      }
+
+      .mb-20 {
+        margin-bottom: 20px;
+      }
+    </style>
+    <!-- 布局设置 -->
+    <link rel="stylesheet" type="text/css" href="css/layout.css" />
+  </head>
+  <body>
+    <main class="main mt-20 mb-20">
+      <!-- 侧边栏 -->
+      <aside class="sidebar">
+        <h3>标签</h3>
+        <section class="links">
+          <a href="#html">html</a>
+
+          <a href="#head">head</a>
+
+          <a href="#body">body</a>
+
+          <a href="#title">title</a>
+
+          <a href="#base">base</a>
+
+          <a href="#link">link</a>
+
+          <a href="#meta">meta</a>
+
+          <a href="#script">script</a>
+
+          <a href="#style">style</a>
+        </section>
+      </aside>
+
+      <!-- 内容区 -->
+      <section class="content">
+        <section id="html" class="tag">
+          <h3>html</h3>
+          <article class="intro">定义一个 HTML 文档的根元素。</article>
+        </section>
+
+        <section id="head" class="tag">
+          <h3>head</h3>
+          <article class="intro">
+            包含网页的元数据（例如标题、字符集、链接的外部文件等）。
+          </article>
+        </section>
+
+        <section id="body" class="tag">
+          <h3>body</h3>
+          <article class="intro">
+            包含网页的可见内容，显示在浏览器中的所有内容都放在 &lt;body&gt;
+            标签内。
+          </article>
+        </section>
+
+        <section id="title" class="tag">
+          <h3>title</h3>
+          <article class="intro">
+            用于定义网页的标题，这个标题会显示在浏览器的标签栏或者窗口标题栏中。
+          </article>
+        </section>
+
+        <section id="base" class="tag">
+          <h3>base</h3>
+          <article class="intro">
+            定义文档中所有相对链接的基本 URL，通常放在 &lt;head&gt; 标签内。
+          </article>
+        </section>
+
+        <section id="link" class="tag">
+          <h3>link</h3>
+          <article class="intro">
+            用于在文档中链接外部资源，最常见的用途是连接 CSS 样式表。
+          </article>
+        </section>
+
+        <section id="meta" class="tag">
+          <h3>meta</h3>
+          <article class="intro">
+            用于提供关于 HTML 文档的元数据，例如字符集、页面描述、关键字等。
+          </article>
+        </section>
+
+        <section id="script" class="tag">
+          <h3>script</h3>
+          <article class="intro">
+            用于定义或链接外部的 JavaScript 脚本，可以放在 &lt;head&gt; 或
+            &lt;body&gt; 中。
+          </article>
+        </section>
+
+        <section id="style" class="tag">
+          <h3>style</h3>
+          <article class="intro">用于在 HTML 文档中直接包含 CSS 样式。</article>
+        </section>
+      </section>
+    </main>
+  </body>
+
+  <script>
+    const links = document.querySelector(".links");
+    const allLinks = document.querySelectorAll(".links a");
+    links.addEventListener("click", (event) => {
+      allLinks.forEach((link) => link.classList.remove("selected"));
+      event.target.classList.add("selected");
+    });
+  </script>
+</html>
+
+<!-- <section class="example mt-20">
+    <p class="mb-20">效果体验：</p>
+    <a href="aa">点我跳转百度</a>
+</section> -->

@@ -1,0 +1,69 @@
+.main {
+  display: flex;
+}
+
+.main > .sidebar,
+.main > .content {
+  padding-inline: 32px;
+  padding-bottom: 48px;
+}
+
+/* 侧边栏 */
+.sidebar {
+  flex: 1 0 202px;
+}
+
+.sidebar > .links {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar > .links > a {
+  display: block;
+  cursor: pointer;
+  padding: 10px 16px;
+}
+
+.sidebar > .links > a.selected {
+  color: #409eff;
+  background-color: #409eff1a;
+  border-radius: 8px;
+}
+
+.sidebar > .links > a:hover {
+  color: #409eff;
+  background-color: #409eff1a;
+  border-radius: 8px;
+}
+
+/* 内容区 */
+.content {
+  flex: 4 0 1008px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.content > section {
+  border: 1px solid rgb(228, 231, 237);
+  border-radius: 4px;
+}
+
+.content > section > h3,
+.content > section > .intro,
+.content > section > .example {
+  padding: 8px 12px;
+}
+
+.content > section > h3 {
+  border-bottom: 1px solid rgb(228, 231, 237);
+}
+
+.content > section > .intro {
+  font-size: 0.9em;
+}
+
+.content > section > .intro > .example > p {
+  color: black;
+  font-weight: 600;
+}
