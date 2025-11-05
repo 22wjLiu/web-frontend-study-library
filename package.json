@@ -1,24 +1,25 @@
 {
-    "devDependencies": {
-        "@commitlint/cli": "^20.1.0",
-        "@commitlint/config-conventional": "^20.0.0",
-        "commitizen": "^4.3.1",
-        "cz-git": "^1.12.0",
-        "husky": "^9.1.7",
-        "live-server": "^1.2.2",
-        "prettier": "^3.6.2"
-    },
-    "scripts": {
-        "commit": "pnpm cz",
-        "dev": "live-server --open=./src/index.html --watch=\"./\"",
-        "start": "pnpm run dev",
-        "prepare": "husky",
-        "format": "prettier --write ."
-    },
-    "config": {
-        "commitizen": {
-            "path": "node_modules/cz-git"
-        }
-    },
-    "type": "module"
+  "devDependencies": {
+    "@commitlint/cli": "^20.1.0",
+    "@commitlint/config-conventional": "^20.0.0",
+    "commitizen": "^4.3.1",
+    "cz-git": "^1.12.0",
+    "husky": "^9.1.7",
+    "live-server": "^1.2.2",
+    "prettier": "^3.6.2"
+  },
+  "scripts": {
+    "commit": "pnpm cz",
+    "dev": "live-server --open=./src/index.html --watch=\"./\"",
+    "remote": "live-server --host=0.0.0.0 --open=./src/index.html --watch=\"./\"",
+    "start": "pnpm run dev",
+    "prepare": "husky",
+    "format": "prettier --write ."
+  },
+  "config": {
+    "commitizen": {
+      "path": "node_modules/cz-git"
+    }
+  },
+  "type": "module"
 }
