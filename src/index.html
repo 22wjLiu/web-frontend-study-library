@@ -18,66 +18,299 @@
         text-decoration: none;
       }
 
+      input {
+        outline: none;
+        border: none;
+      }
+
       h3 {
         color: black;
-      }
-
-      .mt-20 {
-        margin-top: 20px;
-      }
-
-      .ml-20 {
-        margin-left: 20px;
-      }
-
-      .mr-20 {
-        margin-right: 20px;
-      }
-
-      .mb-20 {
-        margin-bottom: 20px;
       }
     </style>
     <!-- 布局设置 -->
     <link rel="stylesheet" type="text/css" href="css/layout.css" />
   </head>
   <body>
-    <main class="main mt-20 mb-20">
+    <main class="main">
       <!-- 侧边栏 -->
       <aside class="sidebar">
+        <div class="searcher-wrapper">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 24 24"
+            width="48"
+            height="48"
+          >
+            <!-- 放大镜的圆形镜头 -->
+            <circle
+              cx="10"
+              cy="10"
+              r="6"
+              stroke="black"
+              stroke-width="2"
+              fill="none"
+            />
+
+            <!-- 放大镜的手柄 -->
+            <line
+              x1="15"
+              y1="15"
+              x2="21"
+              y2="21"
+              stroke="black"
+              stroke-width="2"
+            />
+          </svg>
+          <input id="searcher" type="text" />
+        </div>
         <h3>标签</h3>
         <section class="links">
-          <a href="#html">html</a>
+          <a href="#a">a</a>
 
-          <a href="#head">head</a>
+          <a href="#area">area</a>
 
-          <a href="#body">body</a>
+          <a href="#article">article</a>
 
-          <a href="#title">title</a>
+          <a href="#aside">aside</a>
+
+          <a href="#audio">audio</a>
+
+          <a href="#b">b</a>
 
           <a href="#base">base</a>
 
+          <a href="#big">big</a>
+
+          <a href="#blockquote">blockquote</a>
+
+          <a href="#body">body</a>
+
+          <a href="#br">br</a>
+
+          <a href="#button">button</a>
+
+          <a href="#canvas">canvas</a>
+
+          <a href="#caption">caption</a>
+
+          <a href="#center">center</a>
+
+          <a href="#datalist">datalist</a>
+
+          <a href="#dd">dd</a>
+
+          <a href="#details">details</a>
+
+          <a href="#div">div</a> <a href="#dl">dl</a>
+
+          <a href="#dt">dt</a>
+
+          <a href="#em">em</a>
+
+          <a href="#fieldset">fieldset</a>
+
+          <a href="#figcaption">figcaption</a>
+
+          <a href="#figure">figure</a>
+
+          <a href="#font">font</a>
+
+          <a href="#form">form</a>
+
+          <a href="#frame">frame</a>
+
+          <a href="#frameset">frameset</a>
+
+          <a href="#head">head</a>
+
+          <a href="#headings">h1 - h6</a>
+
+          <a href="#html">html</a>
+
+          <a href="#i">i</a>
+
+          <a href="#iframe">iframe</a>
+
+          <a href="#image">image</a>
+
+          <a href="#input">input</a>
+
+          <a href="#keygen">keygen</a>
+
+          <a href="#label">label</a>
+
+          <a href="#legend">legend</a>
+
+          <a href="#li">li</a>
+
           <a href="#link">link</a>
+
+          <a href="#map">map</a>
+
+          <a href="#mark">mark</a>
 
           <a href="#meta">meta</a>
 
+          <a href="#meter">meter</a>
+
+          <a href="#ol">ol</a>
+
+          <a href="#optgroup">optgroup</a>
+
+          <a href="#option">option</a>
+
+          <a href="#output">output</a>
+
+          <a href="#p">p</a>
+
+          <a href="#progress">progress</a>
+
           <a href="#script">script</a>
 
+          <a href="#section">section</a>
+
+          <a href="#select">select</a>
+
+          <a href="#small">small</a>
+
+          <a href="#source">source</a>
+
+          <a href="#strike">strike</a>
+
+          <a href="#strong">strong</a>
+
           <a href="#style">style</a>
+
+          <a href="#sub">sub</a>
+
+          <a href="#summary">summary</a>
+
+          <a href="#sup">sup</a>
+
+          <a href="#svg">svg</a>
+
+          <a href="#table">table</a>
+
+          <a href="#td">td</a>
+
+          <a href="#textarea">textarea</a>
+
+          <a href="#th">th</a>
+
+          <a href="#title">title</a>
+
+          <a href="#tr">tr</a>
+
+          <a href="#u">u</a>
+
+          <a href="#ul">ul</a>
+
+          <a href="#video">video</a>
         </section>
       </aside>
 
       <!-- 内容区 -->
       <section class="content">
-        <section id="html" class="tag">
-          <h3>html</h3>
-          <article class="intro">定义一个 HTML 文档的根元素。</article>
+        <section id="a" class="tag">
+          <h3>a</h3>
+          <article class="intro">
+            <p>用于定义一个超链接，允许用户跳转到其他页面或资源。</p>
+            <p>使用效果如下：</p>
+            <p>
+              <a href="https://www.baidu.com">点击我跳转百度</a>
+            </p>
+          </article>
         </section>
 
-        <section id="head" class="tag">
-          <h3>head</h3>
+        <section id="area" class="tag">
+          <h3>area</h3>
           <article class="intro">
-            包含网页的元数据（例如标题、字符集、链接的外部文件等）。
+            <p>
+              定义图像映射中的一个区域，可以使图像的某一部分成为可点击的链接。
+            </p>
+            <p>使用效果：</p>
+            <p>
+              <img
+                src="https://images.unsplash.com/photo-1663524789630-b18292c8de6e?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE1fHx8ZW58MHx8fHx8&ixlib=rb-4.1.0&q=60&w=3000"
+                alt="可点击物品示例"
+                usemap="#itemMap"
+                width="900"
+              />
+
+              <map name="itemMap">
+                <!-- 💻 笔记本电脑 -->
+                <area
+                  shape="rect"
+                  coords="120,230,570,420"
+                  href="https://www.apple.com/macbook-air/"
+                  alt="Laptop"
+                  target="_blank"
+                />
+
+                <!-- 📱 手机 -->
+                <area
+                  shape="rect"
+                  coords="580,240,700,420"
+                  href="https://www.apple.com/iphone/"
+                  alt="Phone"
+                  target="_blank"
+                />
+
+                <!-- 🎧 耳机（圆形） -->
+                <area
+                  shape="circle"
+                  coords="720,460,60"
+                  href="https://www.sony.com/headphones"
+                  alt="Headphones"
+                  target="_blank"
+                />
+              </map>
+            </p>
+          </article>
+        </section>
+
+        <section id="article" class="tag">
+          <h3>article</h3>
+          <article class="intro">
+            定义独立的内容区域，通常是文章、帖子等。
+          </article>
+        </section>
+
+        <section id="aside" class="tag">
+          <h3>aside</h3>
+          <article class="intro">
+            定义与页面主要内容相关的独立内容，通常用于侧边栏。
+          </article>
+        </section>
+
+        <section id="audio" class="tag">
+          <h3>audio</h3>
+          <article class="intro">
+            用于在网页中嵌入音频文件，如 MP3 或 WAV 格式。
+          </article>
+        </section>
+
+        <section id="b" class="tag">
+          <h3>b</h3>
+          <article class="intro">用于加粗文本，强调文本的重要性。</article>
+        </section>
+
+        <section id="base" class="tag">
+          <h3>base</h3>
+          <article class="intro">
+            定义文档中所有相对链接的基本 URL，通常放在 &lt;head&gt; 标签内。
+          </article>
+        </section>
+
+        <section id="big" class="tag">
+          <h3>big</h3>
+          <article class="intro">用于使文本变大。</article>
+        </section>
+
+        <section id="blockquote" class="tag">
+          <h3>blockquote</h3>
+          <article class="intro">
+            用于定义一个长引用的块级元素，通常用来引用外部文本或段落。
           </article>
         </section>
 
@@ -89,17 +322,207 @@
           </article>
         </section>
 
-        <section id="title" class="tag">
-          <h3>title</h3>
+        <section id="br" class="tag">
+          <h3>br</h3>
           <article class="intro">
-            用于定义网页的标题，这个标题会显示在浏览器的标签栏或者窗口标题栏中。
+            用于在文本中插入换行符，通常在不需要创建新的段落时使用。
           </article>
         </section>
 
-        <section id="base" class="tag">
-          <h3>base</h3>
+        <section id="button" class="tag">
+          <h3>button</h3>
           <article class="intro">
-            定义文档中所有相对链接的基本 URL，通常放在 &lt;head&gt; 标签内。
+            定义一个按钮，可以触发表单提交或其他操作。
+          </article>
+        </section>
+
+        <section id="canvas" class="tag">
+          <h3>canvas</h3>
+          <article class="intro">
+            用于在网页中动态绘制图形，通常通过 JavaScript 控制。
+          </article>
+        </section>
+
+        <section id="caption" class="tag">
+          <h3>caption</h3>
+          <article class="intro">
+            用于为表格提供标题或说明。通常放在 &lt;table&gt; 标签的第一个位置。
+          </article>
+        </section>
+
+        <section id="center" class="tag">
+          <h3>center</h3>
+          <article class="intro">
+            用于将元素水平居中显示（在 HTML5 中已不推荐使用，建议使用 CSS
+            样式）。
+          </article>
+        </section>
+
+        <section id="datalist" class="tag">
+          <h3>datalist</h3>
+          <article class="intro">
+            定义一组预定义的选项，供 &lt;input&gt;
+            元素使用，允许用户选择其中之一。
+          </article>
+        </section>
+
+        <section id="dd" class="tag">
+          <h3>dd</h3>
+          <article class="intro">定义定义列表中的描述。</article>
+        </section>
+
+        <section id="details" class="tag">
+          <h3>details</h3>
+          <article class="intro">
+            用于创建一个可展开的内容区域，用户可以点击展开/收起内容。
+          </article>
+        </section>
+
+        <section id="div" class="tag">
+          <h3>div</h3>
+          <article class="intro">
+            用于定义一个通用的区块级元素，用于分组其他元素或创建布局。
+          </article>
+        </section>
+        <section id="dl" class="tag">
+          <h3>dl</h3>
+          <article class="intro">定义定义列表。</article>
+        </section>
+
+        <section id="dt" class="tag">
+          <h3>dt</h3>
+          <article class="intro">定义定义列表中的术语。</article>
+        </section>
+
+        <section id="em" class="tag">
+          <h3>em</h3>
+          <article class="intro">用于强调文本，通常呈现为斜体。</article>
+        </section>
+
+        <section id="fieldset" class="tag">
+          <h3>fieldset</h3>
+          <article class="intro">
+            用于对表单中的元素进行分组，通常与 &lt;legend&gt; 一起使用。
+          </article>
+        </section>
+
+        <section id="figcaption" class="tag">
+          <h3>figcaption</h3>
+          <article class="intro">
+            为 &lt;figure&gt; 元素提供一个标题或说明。
+          </article>
+        </section>
+
+        <section id="figure" class="tag">
+          <h3>figure</h3>
+          <article class="intro">
+            用于封装图像、图表等内容，通常与 &lt;figcaption&gt; 一起使用。
+          </article>
+        </section>
+
+        <section id="font" class="tag">
+          <h3>font</h3>
+          <article class="intro">
+            用于为文本设置字体、大小、颜色等属性（在 HTML5
+            中已不推荐使用，建议使用 CSS）。
+          </article>
+        </section>
+
+        <section id="form" class="tag">
+          <h3>form</h3>
+          <article class="intro">
+            定义一个表单，用于收集用户输入的数据。表单内通常包含各种输入元素。
+          </article>
+        </section>
+
+        <section id="frame" class="tag">
+          <h3>frame</h3>
+          <article class="intro">
+            用于在框架中嵌套另一个 HTML 文档，已在 HTML5 中不再推荐使用。
+          </article>
+        </section>
+
+        <section id="frameset" class="tag">
+          <h3>frameset</h3>
+          <article class="intro">
+            用于定义一个网页的框架布局，已在 HTML5 中不再推荐使用。
+          </article>
+        </section>
+
+        <section id="head" class="tag">
+          <h3>head</h3>
+          <article class="intro">
+            包含网页的元数据（例如标题、字符集、链接的外部文件等）。
+          </article>
+        </section>
+
+        <section id="headings" class="tag">
+          <h3>h1 - h6</h3>
+          <article class="intro">
+            定义 HTML 文档中的标题，&lt;h1&gt; 是最重要的标题，&lt;h6&gt;
+            是最不重要的标题。
+          </article>
+        </section>
+
+        <section id="html" class="tag">
+          <h3>html</h3>
+          <article class="intro">定义一个 HTML 文档的根元素。</article>
+        </section>
+
+        <section id="i" class="tag">
+          <h3>i</h3>
+          <article class="intro">
+            用于表示文本的斜体（通常表示不同语言或术语）。
+          </article>
+        </section>
+
+        <section id="iframe" class="tag">
+          <h3>iframe</h3>
+          <article class="intro">
+            用于在当前页面中嵌入另一个 HTML 页面，允许显示外部资源。
+          </article>
+        </section>
+
+        <section id="image" class="tag">
+          <h3>image</h3>
+          <article class="intro">
+            用于在网页中嵌入图像，通常使用 &lt;img&gt; 标签。
+          </article>
+        </section>
+
+        <section id="input" class="tag">
+          <h3>input</h3>
+          <article class="intro">
+            定义一个输入字段，常用于表单内的用户输入，如文本框、复选框、单选按钮等。
+          </article>
+        </section>
+
+        <section id="keygen" class="tag">
+          <h3>keygen</h3>
+          <article class="intro">
+            用于生成密钥对，通常用于表单提交时生成公钥/私钥。
+          </article>
+        </section>
+
+        <section id="label" class="tag">
+          <h3>label</h3>
+          <article class="intro">
+            定义一个标签，用于为表单控件提供描述。通过 `for`
+            属性与表单控件关联。
+          </article>
+        </section>
+
+        <section id="legend" class="tag">
+          <h3>legend</h3>
+          <article class="intro">
+            定义 &lt;fieldset&gt; 元素的标题，描述字段集的内容。
+          </article>
+        </section>
+
+        <section id="li" class="tag">
+          <h3>li</h3>
+          <article class="intro">
+            定义列表中的一项，通常用于有序或无序列表。
           </article>
         </section>
 
@@ -110,10 +533,66 @@
           </article>
         </section>
 
+        <section id="map" class="tag">
+          <h3>map</h3>
+          <article class="intro">
+            用于为图片定义一个可点击区域，通常与 &lt;area&gt; 标签一起使用。
+          </article>
+        </section>
+
+        <section id="mark" class="tag">
+          <h3>mark</h3>
+          <article class="intro">用于高亮显示文本。</article>
+        </section>
+
         <section id="meta" class="tag">
           <h3>meta</h3>
           <article class="intro">
             用于提供关于 HTML 文档的元数据，例如字符集、页面描述、关键字等。
+          </article>
+        </section>
+
+        <section id="meter" class="tag">
+          <h3>meter</h3>
+          <article class="intro">
+            用于表示度量数据，如音量、温度等，显示一个进度条或指示器。
+          </article>
+        </section>
+
+        <section id="ol" class="tag">
+          <h3>ol</h3>
+          <article class="intro">定义有序列表。</article>
+        </section>
+
+        <section id="optgroup" class="tag">
+          <h3>optgroup</h3>
+          <article class="intro">
+            用于将 &lt;select&gt; 元素中的选项分组，增强选择框的可读性。
+          </article>
+        </section>
+
+        <section id="option" class="tag">
+          <h3>option</h3>
+          <article class="intro">
+            定义 &lt;select&gt; 或 &lt;optgroup&gt;
+            中的一个选项，用户可以选择该选项。
+          </article>
+        </section>
+
+        <section id="output" class="tag">
+          <h3>output</h3>
+          <article class="intro">用于展示表单中计算或操作的结果。</article>
+        </section>
+
+        <section id="p" class="tag">
+          <h3>p</h3>
+          <article class="intro">定义一个段落，通常用于显示文本内容。</article>
+        </section>
+
+        <section id="progress" class="tag">
+          <h3>progress</h3>
+          <article class="intro">
+            用于显示任务的进度条，通常表示某个操作的完成程度。
           </article>
         </section>
 
@@ -125,21 +604,209 @@
           </article>
         </section>
 
+        <section id="section" class="tag">
+          <h3>section</h3>
+          <article class="intro">
+            用于定义文档中的一个区域，通常包含有相关性的内容。
+          </article>
+        </section>
+
+        <section id="select" class="tag">
+          <h3>select</h3>
+          <article class="intro">
+            定义一个下拉选择框，允许用户从预定义选项中进行选择。
+          </article>
+        </section>
+
+        <section id="small" class="tag">
+          <h3>small</h3>
+          <article class="intro">用于使文本变小。</article>
+        </section>
+
+        <section id="source" class="tag">
+          <h3>source</h3>
+          <article class="intro">
+            用于为 &lt;audio&gt; 或 &lt;video&gt;
+            元素提供多个媒体源，以支持不同格式的浏览器播放。
+          </article>
+        </section>
+
+        <section id="strike" class="tag">
+          <h3>strike</h3>
+          <article class="intro">用于表示删除线文本。</article>
+        </section>
+
+        <section id="strong" class="tag">
+          <h3>strong</h3>
+          <article class="intro">
+            用于定义文本的重要性，通常表示加粗文本，也对语义有特殊含义，表示强烈强调。
+          </article>
+        </section>
+
         <section id="style" class="tag">
           <h3>style</h3>
           <article class="intro">用于在 HTML 文档中直接包含 CSS 样式。</article>
+        </section>
+
+        <section id="sub" class="tag">
+          <h3>sub</h3>
+          <article class="intro">用于定义下标文本。</article>
+        </section>
+
+        <section id="summary" class="tag">
+          <h3>summary</h3>
+          <article class="intro">
+            定义 &lt;details&gt; 元素的摘要部分，通常用于显示展开/收起的标题。
+          </article>
+        </section>
+
+        <section id="sup" class="tag">
+          <h3>sup</h3>
+          <article class="intro">用于定义上标文本。</article>
+        </section>
+
+        <section id="svg" class="tag">
+          <h3>svg</h3>
+          <article class="intro">
+            用于定义可缩放的矢量图形，通常用于图标和插图。
+          </article>
+        </section>
+
+        <section id="table" class="tag">
+          <h3>table</h3>
+          <article class="intro">
+            用于定义一个表格，包含多个行（&lt;tr&gt;）、列（&lt;td&gt;、&lt;th&gt;）以及表头（&lt;caption&gt;）。
+          </article>
+        </section>
+
+        <section id="td" class="tag">
+          <h3>td</h3>
+          <article class="intro">
+            定义表格中的一个数据单元格，通常用来存储表格中的数据。
+          </article>
+        </section>
+
+        <section id="textarea" class="tag">
+          <h3>textarea</h3>
+          <article class="intro">
+            定义一个多行文本输入框，允许用户输入长文本内容。
+          </article>
+        </section>
+
+        <section id="th" class="tag">
+          <h3>th</h3>
+          <article class="intro">
+            定义表格中的表头单元格，通常用于列标题或行标题，内容默认加粗并居中。
+          </article>
+        </section>
+
+        <section id="title" class="tag">
+          <h3>title</h3>
+          <article class="intro">
+            用于定义网页的标题，这个标题会显示在浏览器的标签栏或者窗口标题栏中。
+          </article>
+        </section>
+
+        <section id="tr" class="tag">
+          <h3>tr</h3>
+          <article class="intro">
+            定义表格中的一行，通常包含多个表格单元格（&lt;td&gt; 或
+            &lt;th&gt;）。
+          </article>
+        </section>
+
+        <section id="u" class="tag">
+          <h3>u</h3>
+          <article class="intro">用于为文本添加下划线。</article>
+        </section>
+
+        <section id="ul" class="tag">
+          <h3>ul</h3>
+          <article class="intro">定义无序列表。</article>
+        </section>
+
+        <section id="video" class="tag">
+          <h3>video</h3>
+          <article class="intro">
+            用于在网页中嵌入视频文件，如 MP4 或 WebM 格式。
+          </article>
         </section>
       </section>
     </main>
   </body>
 
   <script>
+    // 给选中元素添加区别样式
     const links = document.querySelector(".links");
     const allLinks = document.querySelectorAll(".links a");
-    links.addEventListener("click", (event) => {
-      allLinks.forEach((link) => link.classList.remove("selected"));
-      event.target.classList.add("selected");
-    });
+    if (links && allLinks) {
+      links.addEventListener("click", (event) => {
+        allLinks.forEach((link) => link.classList.remove("selected"));
+        event.target.classList.add("selected");
+      });
+      window.addEventListener("hashchange", () => {
+        const currentHash = window.location.hash;
+        if (currentHash && currentHash !== "") {
+          allLinks.forEach((link) => {
+            if (link.getAttribute("href") === currentHash) {
+              link.classList.add("selected");
+            } else {
+              link.classList.remove("selected");
+            }
+          });
+        }
+      });
+    }
+
+    // 搜索功能
+    const searcherWrapper = document.querySelector(".searcher-wrapper");
+    const searcher = document.getElementById("searcher");
+    if (searcherWrapper && searcher) {
+      searcherWrapper.addEventListener("click", () => {
+        searcherWrapper.classList.add("selected");
+        searcher.focus();
+      });
+    }
+    if (searcher && link && allLinks) {
+      searcher.addEventListener("blur", () => {
+        searcherWrapper.classList.remove("selected");
+      });
+
+      searcher.addEventListener("input", () => {
+        allLinks.forEach((link) => {
+          if (link.getAttribute("href").includes(searcher.value)) {
+            link.classList.remove("hidden");
+            const text = link.textContent;
+            if (searcher.value && searcher.value !== "") {
+              const highlightedText = text.replace(
+                searcher.value,
+                `<span class="highlight">${searcher.value}</span>`,
+              );
+              link.innerHTML = highlightedText;
+            } else {
+              const originalText = link.innerHTML.replace(
+                /<span class="highlight">|<\/span>/g,
+                "",
+              );
+              link.innerHTML = originalText;
+            }
+          } else {
+            link.classList.add("hidden");
+          }
+        });
+      });
+
+      searcher.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") {
+          const first = [...allLinks].find(
+            (link) => !link.classList.contains("hidden"),
+          );
+          if (first) {
+            first.click();
+          }
+        }
+      });
+    }
   </script>
 </html>
 
