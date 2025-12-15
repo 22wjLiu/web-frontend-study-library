@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>一个简介的前端HTML标签学习库</title>
+        <title>一个简单的HTML标签介绍库</title>
         <base href="#" />
         <!-- 全局设置 -->
         <style>
@@ -292,6 +292,7 @@
                             定义图像映射中的一个区域，可以使图像的某一部分成为可点击的链接。
                         </p>
                         <p>使用效果：</p>
+                        <p>图片中的笔记本和手机可以点击</p>
                         <p class="img-container">
                             <img
                                 src="https://images.unsplash.com/photo-1663524789630-b18292c8de6e?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE1fHx8ZW58MHx8fHx8&ixlib=rb-4.1.0&q=60&w=3000"
@@ -787,6 +788,30 @@
                                 >（已废弃仅供了解）</span
                             >
                         </p>
+                        <p>效果体验：</p>
+                        <p>
+                            提示：仅在旧版浏览器有效（现代浏览器已不支持
+                            &lt;keygen&gt;）。
+                        </p>
+                        <div>
+                            <form method="GET" action="">
+                                用户名：<input
+                                    name="user"
+                                    class="output-example"
+                                    required
+                                />
+                                <br />
+                                生成密钥：<keygen
+                                    name="pubkey"
+                                    challenge="DEMO-123"
+                                    keytype="RSA"
+                                />
+                                <br /><br />
+                                <button type="submit">
+                                    提交（生成并提交公钥）
+                                </button>
+                            </form>
+                        </div>
                     </article>
                 </section>
 
